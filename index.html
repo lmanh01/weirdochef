@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Weirdo Chef</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen" style="background-image: url('assets/1/2.jpg');">
+      <img id="start-btn" src="assets/1/feature/start.jpg" alt="Start">
+      <img id="end-btn" src="assets/1/feature/end.jpg" alt="End">
+    </div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="screen hidden" style="background-image: url('assets/1/intro.jpg');"></div>
+
+    <!-- Wardrobe Screen -->
+    <div id="wardrobe-screen" class="screen hidden" style="background-image:url('assets/1/wardrobe.jpg')">
+
+      <!-- Slot hiển thị 3 nguyên liệu đã chọn -->
+      <div id="slots">
+        <div id="slot1" class="slot"></div>
+        <div id="slot2" class="slot"></div>
+        <div id="slot3" class="slot"></div>
+      </div>
+
+      <!-- Nguyên liệu để chọn -->
+      <div id="ingredients">
+        <!-- Ngăn 1 -->
+        <img src="assets/1/feature/blood.jpg"  class="blood"  data-ing="blood">
+        <img src="assets/1/feature/sweat.jpg"  class="sweat"  data-ing="sweat">
+        <img src="assets/1/feature/tear.jpg"   class="tear"   data-ing="tear">
+        <img src="assets/1/feature/saliva.jpg" class="saliva" data-ing="saliva">
+
+        <!-- Ngăn 2 -->
+        <img src="assets/1/feature/fear.jpg"   class="fear"   data-ing="fear">
+        <img src="assets/1/feature/dream.jpg"  class="dream"  data-ing="dream">
+        <img src="assets/1/feature/hope.jpg"   class="hope"   data-ing="hope">
+
+        <!-- Ngăn 3 -->
+        <img src="assets/1/feature/soul.jpg"   class="soul"   data-ing="soul">
+        <img src="assets/1/feature/love.jpg"   class="love"   data-ing="love">
+      </div>
+    </div>
+
+    <!-- Cooking Screen -->
+    <div id="cooking-screen" class="screen hidden">
+      <video id="cooking-video" src="assets/1/cooking.mp4"></video>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen hidden">
+      <img id="result-img" src="" alt="Result">
+    </div>
+
+    <!-- Final Screen -->
+    <div id="final-screen" class="screen hidden">
+      <img id="tryagain-btn" src="assets/1/feature/try%20again.jpg" alt="Try Again">
+      <img id="end2-btn" src="assets/1/feature/end.jpg" alt="End">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
